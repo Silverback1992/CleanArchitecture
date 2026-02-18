@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/SOLID/">
+    <Project Path="SOLID/SRP/SRP.csproj" />
+  </Folder>
+</Solution>
